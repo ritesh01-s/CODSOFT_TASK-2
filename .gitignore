@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+database.db
+instance/
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.log
